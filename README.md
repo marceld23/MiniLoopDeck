@@ -1,10 +1,18 @@
 # MiniLoopDeck
 
-A lo-fi, touch-driven sample looper for the **M5Stack Core2**, with an optional
-**M5Stack StickS3** acting as a wireless microphone for true live overdub.
+> **An experimental lo-fi sound looper toy.**
+> The **M5Stack Core2** is the looper (touchscreen, mixer, speaker, effects) and
+> an **M5Stack StickS3** is a wireless microphone. They talk over the air via
+> ESP-NOW, so you can record into the Core2 from the stick while it keeps
+> playing — a hands-on, slightly glitchy little groovebox, not a polished
+> product.
 
 Record short loops, stack them across four tracks, mangle them with lo-fi
-effects, and merge them down — all from the Core2 touchscreen.
+effects, and merge them down — all from the Core2 touchscreen. The StickS3 is
+held like a little handheld mic and triggers recording with its button.
+
+This is a hobby / experimentation project: expect rough edges, lo-fi audio, and
+the charm that comes with both.
 
 ---
 
