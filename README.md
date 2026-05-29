@@ -147,3 +147,9 @@ wireless overdub from the StickS3.
 
 Possible next steps: IMU (BMI270) motion → effect parameters on the stick,
 SD card save/load of loops, headphone/line-out for clean overdub, pitch/speed.
+
+---
+
+## License
+
+[MIT](LICENSE) © Marcel Dütscher
